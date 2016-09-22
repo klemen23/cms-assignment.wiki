@@ -5,10 +5,10 @@
 
 ```javascript
 {
-   title       : String;
-   body        : String;
-   image URL   : String;
-   author      : String;
+   title       : String,
+   body        : String,
+   imageURLs   : String,
+   author      : String,
    dateCreated : {type:Date, default: Date.now },
    tags        : [String]  
 }
@@ -17,11 +17,12 @@
 
 ```javascript
 {
-   title       : String;
-   body        : String;
-   image URL   : String;
+   title       : String,
+   body        : String,
+   imageURLs   : [String],
+   link        : String,
    status      : { type:Bollean, default:false }
-   author      : String;
+   author      : String,
    dateCreated : {type:Date, default: Date.now },
    tags        : [String]  
 }
